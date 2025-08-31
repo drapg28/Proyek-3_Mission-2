@@ -1,0 +1,9 @@
+<?php
+    $bil=2;
+    if ($bil < 0)
+    {
+        echo "bilangan negatif";
+    } else {
+        echo "bilangan positif atau nol";
+    }
+?>
